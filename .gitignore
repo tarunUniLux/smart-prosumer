@@ -1,0 +1,4 @@
+# Python cache directory
+__pycache__/
+venv/
+.venv/
